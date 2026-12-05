@@ -71,6 +71,16 @@ cc_prebuilt_library_shared {
 }
 
 android_app_import {
+	name: "PowerOffAlarm",
+	owner: "oppo",
+	apk: "proprietary/app/PowerOffAlarm/PowerOffAlarm.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+}
+
+android_app_import {
 	name: "qcrilmsgtunnel",
 	owner: "oppo",
 	apk: "proprietary/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
